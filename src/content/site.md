@@ -7,8 +7,8 @@ name: Addison Kalanther
 seo:
   title: "Addison Kalanther"
   description: >-
-    PhD student at UC Berkeley (BAIR) interested in generalist robots and agents,
-    researching efficient reinforcement learning and pretraining for downstream RL.
+    PhD student at UC Berkeley (BAIR) researching efficient reinforcement learning
+    and pretraining for downstream RL, toward generalist robots and agents.
   jobTitle: PhD Student
   topics:
     - Reinforcement learning
