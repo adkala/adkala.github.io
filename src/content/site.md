@@ -1,18 +1,19 @@
 ---
 name: Addison Kalanther
 
-# Search and link-preview metadata. Positions the site around generalist robots
-# and efficient RL;
-# the papers below are the record, this is the direction.
+# Search and link-preview metadata. Positions the site around generalist robots,
+# efficient RL and pretraining; the papers below are the record, this is the
+# direction.
 seo:
   title: "Addison Kalanther"
   description: >-
     PhD student at UC Berkeley (BAIR) interested in generalist robots and agents,
-    researching efficient reinforcement learning.
+    researching efficient reinforcement learning and pretraining for downstream RL.
   jobTitle: PhD Student
   topics:
     - Reinforcement learning
     - Efficient reinforcement learning
+    - Pretraining for reinforcement learning
     - Generalist robots
     - AI agents
     - Robot learning
@@ -115,6 +116,6 @@ experience:
     dates: "2022, 2023"
 ---
 
-I am interested in generalist robots and agents. I primarily research efficient reinforcement learning. My earlier work was on multi-agent RL and autonomous racing.
+I am interested in generalist robots and agents. I primarily research efficient reinforcement learning, focusing on pretraining for downstream RL. My earlier work was on multi-agent RL and autonomous racing.
 
 First-year EECS PhD student at UC Berkeley, advised by [Shankar Sastry](https://www.eecs.berkeley.edu/Faculty/Homepages/sastry.html) in Berkeley AI Research.
