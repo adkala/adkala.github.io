@@ -1,21 +1,21 @@
 ---
 name: Addison Kalanther
 
-# Search and link-preview metadata. Positions the site around robot learning;
+# Search and link-preview metadata. Positions the site around generalist robots
+# and efficient RL;
 # the papers below are the record, this is the direction.
 seo:
-  title: "Addison Kalanther — Robot Learning Researcher, UC Berkeley"
+  title: "Addison Kalanther"
   description: >-
-    Robot learning researcher at UC Berkeley (BAIR) working on generalist robot policies,
-    vision-language-action models, and reinforcement learning.
-  jobTitle: PhD Student, Robot Learning
+    PhD student at UC Berkeley (BAIR) interested in generalist robots and agents,
+    researching efficient reinforcement learning.
+  jobTitle: PhD Student
   topics:
-    - Robot learning
-    - Representation learning
-    - Robotics
-    - Generalist robot policies
-    - Vision-language-action models
     - Reinforcement learning
+    - Efficient reinforcement learning
+    - Generalist robots
+    - AI agents
+    - Robot learning
     - Multi-agent reinforcement learning
   affiliations:
     - name: University of California, Berkeley
@@ -42,7 +42,7 @@ research:
     url: "https://arxiv.org/abs/2610.04937"
     thumb: level-k
     authors: ["A. Kalanther", "S. Bharvirkar", "D. Bostwick", "C. Maheshwari", "S. Sastry"]
-    venue: "Under review"
+    venue: "Preprint"
     year: 2026
     links:
       - label: arXiv
@@ -105,16 +105,16 @@ experience:
     role: Blog editor and website manager
     dates: "2025–"
   - org: BeamNG
-    role: Research engineer intern, built a crash-simulation environment for learning vehicle damage
+    role: Research engineer intern, vehicle simulation
     dates: "2024"
   - org: Robot Open Autonomous Racing
-    role: Undergraduate researcher, learned localization and control for full-size autonomous race cars
+    role: Student researcher
     dates: "2023–24"
   - org: Salesforce
-    role: Software engineer intern, fine-tuned a small LLM for product categorization
+    role: Software engineer intern, AI integration
     dates: "2022, 2023"
 ---
 
-I work on robot learning: how pretrained representations shape what robots can learn downstream, especially with reinforcement learning. My earlier work was on multi-robot RL and autonomous racing. I also work on autonomous manufacturing at [Tensr](https://tensr.com).
+I am interested in generalist robots and agents. I primarily research efficient reinforcement learning. My earlier work was on multi-agent RL and autonomous racing.
 
 First-year EECS PhD student at UC Berkeley, advised by [Shankar Sastry](https://www.eecs.berkeley.edu/Faculty/Homepages/sastry.html) in Berkeley AI Research.
